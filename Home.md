@@ -16,4 +16,4 @@ The plugin can then be installed by running
 ### Plugin configuration files
 As a result of successful installation following configuration file appears.
 
-- `$IDP_HOME/conf/candourid.properties` - main configuration file.
+- `$IDP_HOME/conf/authn/candourid.properties` - main configuration file.
