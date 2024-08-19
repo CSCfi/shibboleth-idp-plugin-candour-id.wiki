@@ -14,6 +14,6 @@ The plugin can then be installed by running
 `$IDP_HOME/bin/plugin.sh -i https://github.com/CSCfi/shibboleth-idp-plugin-candour-id/releases/download/v0.9.0-alpha.1/shibboleth-idp-plugin-candourid-0.9.0-alpha.1.tar.gz`
 
 ### Plugin configuration files
-As a result of successful installation following views/configuration files appear.
+As a result of successful installation following configuration files appear.
 
 - `$IDP_HOME/conf/candourid.properties` - main configuration file.
