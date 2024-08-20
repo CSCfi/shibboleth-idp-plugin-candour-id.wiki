@@ -25,3 +25,7 @@ Candour API location and credentials are set in `$IDP_HOME/conf/authn/candourid.
 
 ## Have a go
 This should be enough. You should be able to have a go now. Candour authentication flow will direct you to Candour to authenticate using the parameters defined in `$IDP_HOME/conf/authn/candourid.properties`.
+
+# Attributes
+
+# Advanced requests
