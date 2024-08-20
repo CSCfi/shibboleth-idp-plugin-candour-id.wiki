@@ -22,3 +22,6 @@ Candour API location and credentials are set in `$IDP_HOME/conf/authn/candourid.
 `# Candour API client hmac key. Place it to a file you store secrets to.`
 
 `candour.clientHmacKey = d818a281-3226-4615-8455-7a004894ca97`
+
+## Have a go
+This should be enough. You should be able to have a go now. Candour authentication flow will direct you to Candour to authenticate using the parameters defined in `$IDP_HOME/conf/authn/candourid.properties`.
