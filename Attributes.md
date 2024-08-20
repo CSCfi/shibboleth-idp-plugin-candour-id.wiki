@@ -13,7 +13,7 @@ The claims are added as IdPAttributePrincipal to subjects principal. In practise
 ## Example
 ```
 <AttributeDefinition id="candourName" xsi:type="Simple">
-    <InputDataConnector ref="upstreamAttributes" attributeNames="name" />
+    <InputDataConnector ref="candourAttributes" attributeNames="name" />
 </AttributeDefinition>
 
 <DataConnector id="candourAttributes" xsi:type="Subject" />
