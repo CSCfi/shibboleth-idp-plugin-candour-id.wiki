@@ -1,4 +1,14 @@
-Candour API returns user claims in response to invitation result request. The claims are added as IdPAttributePrincipal to subjects principal. In practise this means that any claim returned from Candour may be resolved with 'Subject' DataConnector.
+Candour API returns user claims in response to invitation result request. 
+
+The claims Candour API returns is controlled by '$IDP_HOME/conf/authn/candourid.properties'. See section Result Properties for possible claims you may request. By default only 'name' is requested.
+
+```
+### What is wanted from results of the verification. At least one has to be set true.
+
+## Name data extracted from ID document.
+candour.resultProperties.name = true
+```
+The claims are added as IdPAttributePrincipal to subjects principal. In practise this means that any claim returned from Candour may be resolved with 'Subject' DataConnector.
 
 # Example
 ```
