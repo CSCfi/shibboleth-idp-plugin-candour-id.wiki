@@ -7,9 +7,9 @@ Candour id authentication flow is enabled in file `$IDP_HOME/conf/authn/authn.pr
 `idp.authn.flows = candourid`
 
 ## Set Candour API configuration
-Candour API location and credentials are set in `$IDP_HOME/conf/authn/candourid.properties`
+Candour API location and credentials are set in `$IDP_HOME/conf/authn/candourid.properties`. Replace the defaults with the API location and credentials you are using.
 
-#### Candour API access properties 
+`#### Candour API access properties` 
 
 `# Candour API location.`
 
