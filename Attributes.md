@@ -1,6 +1,6 @@
 Candour API returns user claims in response to invitation result request. 
 
-The claims Candour API returns is controlled by `$IDP_HOME/conf/authn/candourid.properties`. See section Result Properties for possible claims you may request. By default only `name` is requested.
+The claims Candour API returns is controlled by `$IDP_HOME/conf/authn/candourid.properties`. See section about verification results for possible claims you may request. By default only `name` is requested.
 
 ```
 ### What is wanted from results of the verification. At least one has to be set true.
