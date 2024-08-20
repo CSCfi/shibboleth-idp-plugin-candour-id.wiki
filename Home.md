@@ -11,7 +11,7 @@ Truststore needs to be created only once. Download [truststore.asc](https://gith
 
 The plugin can then be installed by running
 
-`$IDP_HOME/bin/plugin.sh -i https://github.com/CSCfi/shibboleth-idp-plugin-candour-id/releases/download/v0.9.0-alpha.1/shibboleth-idp-plugin-candourid-0.9.0-alpha.1.tar.gz`
+`$IDP_HOME/bin/plugin.sh -i https://github.com/CSCfi/shibboleth-idp-plugin-candour-id/releases/download/v0.9.0-alpha.1/shibboleth-idp-plugin-candourid-0.9.0.tar.gz`
 
 ### Plugin configuration files
 As a result of successful installation following configuration file appears.
