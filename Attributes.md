@@ -10,7 +10,7 @@ candour.resultProperties.name = true
 ```
 The claims are added as IdPAttributePrincipal to subjects principal. In practise this means that any claim returned from Candour may be resolved with 'Subject' DataConnector.
 
-# Example
+## Example
 ```
 <AttributeDefinition id="candourName" xsi:type="Simple">
     <InputDataConnector ref="upstreamAttributes" attributeNames="name" />
