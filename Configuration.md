@@ -12,10 +12,13 @@ Candour API location and credentials are set in `$IDP_HOME/conf/authn/candourid.
 #### Candour API access properties 
 
 `# Candour API location.`
+
 `candour.apiURI = https://rest-sandbox.candour.fi/v1`
 
 `# Candour API client public key.`
+
 `candour.clientPublicKey = 4c75a6b6-88e5-4365-972b-f88edb7f14e8`
 
 `# Candour API client hmac key. Place it to a file you store secrets to.`
+
 `candour.clientHmacKey = d818a281-3226-4615-8455-7a004894ca97`
