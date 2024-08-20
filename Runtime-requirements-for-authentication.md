@@ -1,4 +1,4 @@
-How candour authentication is performed is defined statically in `$IDP_HOME/conf/authn/candourid.properties`. This is not always enough. If you have a need to modify authentication parameters runtime, i.e. require for instance Candour to match the users name, you may define a `candour.invitationRequestPayloadStrategy` bean to resolve the request.
+How candour authentication is performed is defined statically in `$IDP_HOME/conf/authn/candourid.properties`. This is not always enough. If you have a need to modify authentication parameters runtime, i.e. require for instance Candour to match the users name, you may define a `candour.invitationRequestPayloadStrategy` bean to resolve the request. Here is a example bean with it's helper beans placed to `$IDP_HOME/conf/global.xml`. Naming of fields follows members in property files.
 
 ```
        <!-- Deployer defined function for setting request payload. -->
@@ -7,14 +7,15 @@ How candour authentication is performed is defined statically in `$IDP_HOME/conf
            <constructor-arg>
                <value>
                    <![CDATA[
-                   //Travel profile request context to search what is actually required
-                   //input.
+                   // First and lastname are really resolved traveling profile request context that is set as 'input'
+                   var lastName = "Virtanen";
+                   var firstName = "Pertti Perus";
                    custom.setTries(1);
                    custom.getAllowedVerificationMethods().setRfidApp(true);
                    custom.getAllowedVerificationDocuments().setIdCard(true);
                    custom.getResultProperties().setNameScore(true);
-                   custom.getUser().setLastName("Virtanen");
-                   custom.getUser().setFirstName("Pertti Perus");
+                   custom.getUser().setLastName(lastName);
+                   custom.getUser().setFirstName(firstName);
                    custom.getEnforceValues().setNameScore(80);
                    custom;
                    ]]>
