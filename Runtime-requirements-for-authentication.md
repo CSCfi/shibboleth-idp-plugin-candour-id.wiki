@@ -3,7 +3,7 @@ Candour authentication parameters are statically in `$IDP_HOME/conf/authn/candou
 ```
        <!-- Deployer defined function for setting request payload. -->
        <bean id="candour.invitationRequestPayloadStrategy" parent="shibboleth.ContextFunctions.Scripted" factory-method="inlineScript"
-           p:customObject-ref="candour.invitationRequestPayloadStrategy.candourInvitationRequestPayload">
+           p:customObject-ref="candour.invitationRequestPayloadStrategy.candourInvitationRequestPayload" scope="prototype">
            <constructor-arg>
                <value>
                    <![CDATA[
